@@ -1,0 +1,12 @@
+{
+  "name": "transcribe-audio-marketplace",
+  "description": "Local speech to text for Claude Code",
+  "owner": { "name": "issamalshamaly" },
+  "plugins": [
+    {
+      "name": "transcribe-audio",
+      "source": "./plugins/transcribe-audio",
+      "description": "Give Claude voice notes and recordings: local, private speech to text with Whisper. Strong in Arabic."
+    }
+  ]
+}

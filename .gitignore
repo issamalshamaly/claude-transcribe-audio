@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+# Never publish recordings or transcripts by accident
+*.ogg
+*.opus
+*.mp3
+*.m4a
+*.wav
+*.mp4
+texts/

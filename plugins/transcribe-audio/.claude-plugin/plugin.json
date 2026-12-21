@@ -1,0 +1,8 @@
+{
+  "name": "transcribe-audio",
+  "version": "1.0.0",
+  "description": "Give Claude voice notes and recordings: local, private speech to text with Whisper. Strong in Arabic.",
+  "author": { "name": "issamalshamaly" },
+  "license": "MIT",
+  "keywords": ["audio", "transcription", "speech-to-text", "whisper", "arabic", "voice-notes"]
+}
