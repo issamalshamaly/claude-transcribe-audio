@@ -42,7 +42,7 @@ Python 3.9 or newer, or [uv](https://docs.astral.sh/uv/). ffmpeg is not needed.
 
 | Computer | Runs on | Model | State |
 | --- | --- | --- | --- |
-| Linux with an NVIDIA GPU | GPU | large-v3 | tested: 53 minutes of Arabic voice notes in 8 minutes (laptop RTX 4060) |
+| Linux with an NVIDIA GPU | GPU | large-v3 | tested: a one-minute voice note in about 10 seconds; 44 Arabic notes (53 minutes in all) in 8 minutes (laptop RTX 4060) |
 | Linux without one | CPU | large-v3-turbo | tested: about real time on a 24-thread laptop CPU |
 | macOS, Windows | CPU | large-v3-turbo | should work, not tested yet |
 
