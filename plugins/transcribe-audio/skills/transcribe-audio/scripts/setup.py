@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# transcribe-audio: https://github.com/issamalshamaly/claude-transcribe-audio
+# Copyright (c) 2026 issamalshamaly. MIT License: keep this notice and the LICENSE file
+# in every copy or substantial portion of this file.
 """One-time setup for transcribe.py: a private Python environment and the speech model.
 
     python3 setup.py --check     say what is missing, change nothing

@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# transcribe-audio: https://github.com/issamalshamaly/claude-transcribe-audio
+# Copyright (c) 2026 issamalshamaly. MIT License: keep this notice and the LICENSE file
+# in every copy or substantial portion of this file.
 """Turn recorded audio or video into text, on this machine, with faster-whisper.
 
     python3 transcribe.py note.ogg

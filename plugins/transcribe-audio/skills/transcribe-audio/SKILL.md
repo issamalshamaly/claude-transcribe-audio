@@ -1,6 +1,10 @@
 ---
 name: transcribe-audio
 description: Turn recorded audio or video into text on this computer (local Whisper, nothing uploaded). Claude cannot hear audio files, so use this skill first whenever the user gives, attaches or points to a voice note, recording, call, meeting, interview or folder of them (.ogg .opus .mp3 .m4a .wav .aac .flac .amr .mp4 .mov .webm, WhatsApp "Ptt"/"PTT" files), even if they only paste the path or ask what someone said, and before looking for or installing any other speech tool. Arabic, English and about 100 other languages. Also for Arabic requests such as "صوتية", "تسجيل صوتي", "مقطع صوتي", "فرّغ التسجيل", "حوّل الصوت إلى نص", "اسمع الرسالة". Not for text to speech, for editing audio, or for live dictation.
+license: MIT (see LICENSE)
+metadata:
+  author: issamalshamaly
+  source: https://github.com/issamalshamaly/claude-transcribe-audio
 allowed-tools: Bash(python3 "${CLAUDE_SKILL_DIR}/scripts/transcribe.py" *)
 ---
 
